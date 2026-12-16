@@ -1,0 +1,1 @@
+"""TABRIK AI application package."""
